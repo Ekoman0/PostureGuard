@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# MediaPipe model (büyük dosya, otomatik indirilir)
+*.task
+*.tflite
+
+# Kullanıcı konfigürasyonu (hassas olabilir)
+# ~/.posture_guard_config.json  ← home dizininde, repo dışında
+
+# Loglar
+*.log
+logs/
+
+# Test çıktıları
+*.png
+*.jpg
+*.jpeg
+*.mp4
+screenshots/
